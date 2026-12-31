@@ -33,15 +33,11 @@ Click a name to view that dashboard page.
 
 A quick summary of the whole dataset: total products, average rating, average discount, number of brands, products by marketplace and category, availability and top-rated brands.
 
-🔗 **[Open Executive Overview screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/Executive%20overview.png)**
-
 ![Executive Overview](Dashboard%20screenshots/Executive%20overview.png)
 
 ### 2. Products & Pricing
 
 Price and discount analysis: average price per marketplace, Amazon price by category, Walmart discount by brand, and the most expensive products and brands.
-
-🔗 **[Open Products and Pricing screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/Products%20%26%20pricing.png)**
 
 ![Products and Pricing](Dashboard%20screenshots/Products%20%26%20pricing.png)
 
@@ -49,15 +45,11 @@ Price and discount analysis: average price per marketplace, Amazon price by cate
 
 Customer feedback: review rating distribution, review rating by brand, brands with the most ratings, helpful votes, and price against product rating.
 
-🔗 **[Open Ratings and Reviews screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/Ratings%20%26%20review.png)**
-
 ![Ratings and Reviews](Dashboard%20screenshots/Ratings%20%26%20review.png)
 
 ### 4. Availability & Marketplace
 
 Stock status by marketplace and category, plus how much fulfillment data was captured.
-
-🔗 **[Open Availability and Marketplace screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/Availability%20%26%20Marketplace%20.png)**
 
 ![Availability and Marketplace](Dashboard%20screenshots/Availability%20%26%20Marketplace%20.png)
 
@@ -78,15 +70,11 @@ The model is pretrained; it was not trained on this dataset. The similarity scor
 
 The overview of the dataset and the search settings: marketplace, number of recommendations and minimum similarity.
 
-🔗 **[Open App home screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/All%20marketplace.png)**
-
 ![App home](Dashboard%20screenshots/All%20marketplace.png)
 
 ### Step 2: Select a product
 
 Choose a product to see its marketplace, price, rating, category and brand.
-
-🔗 **[Open Selected product screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/selected%20products.png)**
 
 ![Selected product](Dashboard%20screenshots/selected%20products.png)
 
@@ -94,15 +82,11 @@ Choose a product to see its marketplace, price, rating, category and brand.
 
 Example: for a TCL 65" TV, the app recommends five other TVs with similarity scores from 69.76% to 88.31%.
 
-🔗 **[Open Recommended products screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/recommendation.png)**
-
 ![Recommended products](Dashboard%20screenshots/recommendation.png)
 
 ### Step 4: Recommendation details
 
 Recommendations are grouped by marketplace. If nothing is similar enough, the app says so instead of showing unrelated products.
-
-🔗 **[Open Recommendation details screenshot](https://github.com/Nusratjahan1331/Product-Intelligence-AI-Recommendation/blob/main/Dashboard%20screenshots/recommendation%20details.png)**
 
 ![Recommendation details](Dashboard%20screenshots/recommendation%20details.png)
 
@@ -129,6 +113,7 @@ Recommendations are grouped by marketplace. If nothing is similar enough, the ap
 | `product_recommendation_engine.py` | Builds the recommendation model |
 | `streamlit_app_cross_marketplace.py` | Streamlit web app |
 | `requirements.txt` | Python libraries |
+| [`Product_Intelligence_Project_Report.pdf`](Product_Intelligence_Project_Report.pdf) | Short project report |
 
 ## How to Run
 
