@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+ipython
+textblob
+scikit-learn
+joblib
+streamlit
+sentence-transformers
